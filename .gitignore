@@ -1,0 +1,14 @@
+# VS Code
+.vscode/
+
+# Rust
+/target/
+**/target/
+
+# Build output
+/build/dev/
+/build/release/
+
+# OS noise
+.DS_Store
+Thumbs.db

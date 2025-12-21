@@ -1,0 +1,24 @@
+[package]
+name = "customization"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "customlib"
+crate-type = ["cdylib"]
+
+[[bin]]
+name = "gui"
+path = "src/gui.rs"
+
+[[bin]]
+name = "shell"
+path = "src/shell.rs"
+
+[dependencies]
+common = { path = "../common" }
+windows = { version = ">=0.59, <=0.62", features = [
+    "Win32_Foundation",
+    "Win32_System_Pipes",
+    "Win32_Storage_FileSystem",
+] }
